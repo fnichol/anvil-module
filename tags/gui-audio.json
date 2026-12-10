@@ -15,7 +15,7 @@
     },
     "macos": {
       "all": {
-        "homebrew_cask": ["rode-virtual-channels", "soundsource"]
+        "homebrew_cask": ["rode-virtual-channels", "sidra", "soundsource"]
       }
     }
   },
@@ -26,6 +26,9 @@
       },
       "cachyos": {
         "all": ["cider-repo"]
+      },
+      "macos": {
+        "all": ["sidra-homebrew-tap"]
       }
     }
   }
