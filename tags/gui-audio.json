@@ -5,12 +5,12 @@
   "packages": {
     "arch": {
       "all": {
-        "pacman": ["cider"]
+        "pacman": ["cider", "sidra"]
       }
     },
     "cachyos": {
       "all": {
-        "pacman": ["cider"]
+        "pacman": ["cider", "sidra"]
       }
     },
     "macos": {
@@ -26,10 +26,10 @@
   "hooks": {
     "bootstrap": {
       "arch": {
-        "all": ["cider-repo"]
+        "all": ["cider-repo", "sidra-repo"]
       },
       "cachyos": {
-        "all": ["cider-repo"]
+        "all": ["cider-repo", "sidra-repo"]
       },
       "macos": {
         "all": ["sidra-homebrew-tap"]
