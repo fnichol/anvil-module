@@ -11,9 +11,9 @@
     }
   },
   "hooks": {
-    "configure": {
+    "bootstrap": {
       "all": {
-        "all": []
+        "all": ["aerospace-homebrew-tap"]
       }
     }
   }
