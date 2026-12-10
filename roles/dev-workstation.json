@@ -2,5 +2,5 @@
   "name": "dev-workstation",
   "description": "Workstation for software development",
   "depends_on": ["dev", "workstation"],
-  "tags": ["container-runtime", "gui-virtualization"]
+  "tags": ["container-runtime", "gui-speech-to-text", "gui-virtualization"]
 }

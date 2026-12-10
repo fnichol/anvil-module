@@ -1,0 +1,13 @@
+{
+  "name": "gui-speech-to-text",
+  "description": "Speech to text graphical applications",
+  "depends_on": [],
+  "packages": {
+    "macos": {
+      "all": {
+        "homebrew_cask": ["handy"]
+      }
+    }
+  },
+  "hooks": {}
+}
