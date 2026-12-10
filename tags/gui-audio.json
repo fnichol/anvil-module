@@ -15,7 +15,11 @@
     },
     "macos": {
       "all": {
-        "homebrew_cask": ["rode-virtual-channels", "sidra", "soundsource"]
+        "homebrew_cask": [
+          "rode-virtual-channels",
+          "wimpysworld/tap/sidra",
+          "soundsource"
+        ]
       }
     }
   },
