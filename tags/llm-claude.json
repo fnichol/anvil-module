@@ -10,22 +10,24 @@
     },
     "alpine": {
       "all": {
-        "mise": ["claude"]
+        "mise": ["ast-grep", "claude"]
       }
     },
     "arch": {
       "all": {
-        "mise": ["claude"]
+        "mise": ["claude"],
+        "pacman": ["ast-grep"]
       }
     },
     "cachyos": {
       "all": {
-        "mise": ["claude"]
+        "mise": ["claude"],
+        "pacman": ["ast-grep"]
       }
     },
     "debian": {
       "all": {
-        "mise": ["claude"]
+        "mise": ["ast-grep", "claude"]
       }
     },
     "fedora": {
@@ -40,6 +42,7 @@
     },
     "macos": {
       "all": {
+        "homebrew": ["ast-grep"],
         "mise": ["claude"]
       }
     },
@@ -50,7 +53,7 @@
     },
     "ubuntu": {
       "all": {
-        "mise": ["claude"]
+        "mise": ["ast-grep", "claude"]
       }
     }
   }
