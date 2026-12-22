@@ -3,6 +3,16 @@
   "description": "Speech to text graphical applications",
   "depends_on": [],
   "packages": {
+    "arch": {
+      "all": {
+        "aur": ["handy-bin"]
+      }
+    },
+    "cachyos": {
+      "all": {
+        "aur": ["handy-bin"]
+      }
+    },
     "macos": {
       "all": {
         "homebrew_cask": ["handy"]
